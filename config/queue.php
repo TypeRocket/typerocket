@@ -48,6 +48,18 @@ return [
         |
         */
         'timeout_period' => MINUTE_IN_SECONDS * 10,
+
+        /*
+        |--------------------------------------------------------------------------
+        | Failed Retention Period - Action Scheduler
+        |--------------------------------------------------------------------------
+        |
+        | How long to keep actions with STATUS_FAILED within the database in
+        | seconds. Requires Action Scheduler 4.0 or newer. Use null to keep
+        | failed actions until you remove them yourself.
+        |
+        */
+        'failed_retention_period' => null,
     ],
 
     /*
