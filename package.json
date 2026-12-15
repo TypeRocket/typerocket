@@ -10,7 +10,7 @@
         "production": "vite build --mode production"
     },
     "devDependencies": {
-        "postcss": "^8.5.14",
-        "vite": "^8.0.10"
+        "postcss": "^8.5.35",
+        "vite": "8.4.4"
     }
 }
