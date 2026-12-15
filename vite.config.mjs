@@ -19,6 +19,9 @@ export default defineConfig({
         emptyOutDir: false,
         manifest: false,
         sourcemap: false,
+        watch: process.env.npm_lifecycle_event === 'watch-poll'
+            ? { chokidar: { usePolling: true } }
+            : null,
         rollupOptions: {
             input: entries,
             output: {

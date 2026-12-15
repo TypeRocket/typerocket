@@ -18,7 +18,12 @@ export function mixManifestPlugin({ publicPath, entries, styles }) {
         configResolved(config) {
             mode = config.mode;
         },
-        closeBundle() {
+        buildStart() {
+            for (const source of Object.values(styles)) {
+                this.addWatchFile(path.resolve(source));
+            }
+        },
+        writeBundle() {
             const manifest = {};
             const production = mode === 'production';
 
