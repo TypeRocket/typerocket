@@ -20,6 +20,7 @@ yarn-error.log
 /galaxy-config.php
 auth.json
 /storage/*.key
+/storage/data-grids/
 
 # WordPress
 /wordpress/*.*
