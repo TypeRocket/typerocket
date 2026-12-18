@@ -18,7 +18,7 @@
         }
     ],
     "support": {
-        "docs": "https://typerocket.com/docs/v6/"
+        "docs": "https://typerocket.com/docs/v7/"
     },
     "require": {
         "php": "^8.4",
