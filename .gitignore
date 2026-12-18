@@ -4,6 +4,9 @@
 !/wordpress/wp-content/mu-plugins/
 !/wordpress/wp-content/advanced-cache.php
 
+# Starter mail configuration was previously published by Pro.
+!/config/mail.php
+
 # Vendor
 node_modules
 /vendor
@@ -50,3 +53,9 @@ Thumbs.db
 *.log
 *.zip
 .svn
+
+# Docker
+compose.override.yaml
+compose.override.yml
+docker-compose.override.yaml
+docker-compose.override.yml
