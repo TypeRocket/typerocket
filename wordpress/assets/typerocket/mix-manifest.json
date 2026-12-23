@@ -1,6 +1,7 @@
 {
-    "/js/builder.ext.js": "/js/builder.ext.js?id=5f59253eaee19b05a488",
-    "/js/core.js": "/js/core.js?id=c3b6237dab880fd5bab5",
-    "/css/core.css": "/css/core.css?id=c526ceb3e0d70a142c39",
-    "/js/global.js": "/js/global.js?id=75cc7981400582dfbb12",
+    "/js/builder.ext.js": "/js/builder.ext.js?id=8b76df6189f68955ce62",
+    "/js/core.js": "/js/core.js?id=8e75e090f0509ba4eca4",
+    "/js/media-focal-point.js": "/js/media-focal-point.js?id=369d6caeb69316595e4e",
+    "/css/core.css": "/css/core.css?id=9fb76deae41e1bea8203",
+    "/js/global.js": "/js/global.js?id=1c7d1fc0e7a0bcf4f881",
 }

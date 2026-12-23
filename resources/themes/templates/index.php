@@ -10,4 +10,4 @@
 |
 */
 
-\TypeRocket\Template\View::new('master', ['title' => 'Antennae'])->render();
+\TypeRocket\Template\View::new('master', ['title' => 'Sculptor'])->render();
